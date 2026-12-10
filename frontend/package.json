@@ -9,7 +9,13 @@
     "preview": "vite preview",
     "typecheck": "vue-tsc --noEmit",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "serve": "node deploy/server.mjs",
+    "deploy:v1": "node deploy/switch.mjs v1",
+    "deploy:v2": "node deploy/switch.mjs v2",
+    "fault:once": "node deploy/fault.mjs fail-once",
+    "fault:reset": "node deploy/fault.mjs reset",
+    "verify:atlas": "python3 deploy/verify/verify_e2e.py"
   },
   "dependencies": {
     "vue": "^3.4.21",

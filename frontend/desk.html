@@ -1,3 +1,38 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>现场路线图册</title></head>
-<body><nav><a href="/">返回工作台</a></nav><main><h1>现场路线图册</h1><p>北岭步道 · 三段观察路线</p><button id="open">查看沿线剖面</button><section id="profile" aria-live="polite"></section></main><script type="module" src="./desk.js"></script></body></html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>现场路线图册</title>
+    <style>
+      body{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;max-width:780px;margin:0 auto;padding:24px;color:#1f2937;line-height:1.65}
+      nav{display:flex;gap:18px}
+      nav a{color:#0f766e;text-decoration:none}
+      .release-bar{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:14px 0;padding:10px 14px;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:10px;font-size:14px}
+      .release-badge{font-weight:700;color:#0f766e}
+      #open{font-size:16px;padding:10px 20px;border:0;border-radius:8px;background:#0f766e;color:#fff;cursor:pointer}
+      #open:disabled{opacity:.6;cursor:wait}
+      #profile-status{color:#475569;font-size:14px;min-height:1.5em}
+      .profile-list{padding-left:24px}
+      .profile-segment{margin:6px 0;font-size:16px}
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="/">返回工作台</a>
+      <a data-role="record-back" href="/route?reg=R-18">沿原入口回查登记 R-18</a>
+    </nav>
+    <main>
+      <h1>现场路线图册</h1>
+      <p class="subtitle">北岭步道 · 三段观察路线</p>
+      <div id="release-bar" class="release-bar" data-testid="release-bar" data-release="v1" data-reg="R-18">
+        <span data-role="version-badge" class="release-badge">现场路线图册 · 兼容书签入口</span>
+        <span data-role="reg-badge" class="reg-badge">关联登记 R-18（北坡 → 山脊 · 已确认）</span>
+      </div>
+      <p><button id="open" type="button" data-testid="open-profile">查看沿线剖面</button></p>
+      <p id="profile-status" role="status" aria-live="polite">尚未加载剖面；点击按钮按需读取剖面脚本。</p>
+      <section id="profile" aria-live="polite" data-reg="R-18"></section>
+    </main>
+    <script type="module" src="./desk.js"></script>
+  </body>
+</html>

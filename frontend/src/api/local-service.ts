@@ -36,6 +36,20 @@ export function createEntry(key: string, values: Record<string, string>): Action
     return { ok: false, message: `缺少必填字段：${missing.join('、')}` }
   }
   const rows = listRows(key)
+  // 登记编号是历史回查与重复提交幂等的业务键：同一编号已存在时，
+  // 重复提交只生效一次，不再追加第二条记录（R-20 等在办登记同样适用）。
+  const regNumber = values['登记编号']?.trim()
+  if (regNumber) {
+    const existing = rows.find((row) => String(row['登记编号'] ?? '').trim() === regNumber)
+    if (existing) {
+      return {
+        ok: true,
+        duplicate: true,
+        entry: existing,
+        message: `登记编号 ${regNumber} 已存在（当前状态「${existing.status}」），重复提交未重复生效`,
+      }
+    }
+  }
   const id = Math.max(0, ...rows.map((row) => Number(row.id) || 0)) + 1
   const entry: EntryRow = {
     id,
@@ -45,7 +59,7 @@ export function createEntry(key: string, values: Record<string, string>): Action
     abnormal: false,
   }
   saveRows(key, [...rows, entry])
-  return { ok: true, message: `${meta.entity}已登记` }
+  return { ok: true, entry, message: `${meta.entity}已登记` }
 }
 
 export function runAction(key: string, id: number, action: string): ActionResult {

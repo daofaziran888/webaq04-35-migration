@@ -31,6 +31,9 @@ export type PageResult = {
 export type ActionResult = {
   ok: boolean
   message: string
+  /** 按登记编号去重时命中已有记录，重复提交未再新增。 */
+  duplicate?: boolean
+  entry?: EntryRow
 }
 
 export type OverviewResult = {

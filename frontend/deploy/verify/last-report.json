@@ -1,0 +1,297 @@
+{
+  "base": "http://127.0.0.1:5173",
+  "passed": 58,
+  "total": 58,
+  "checks": [
+    {
+      "name": "R-18 详情按编号打开",
+      "ok": true,
+      "detail": "data-reg=R-18"
+    },
+    {
+      "name": "R-18 原路径为北坡",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "R-18 新路径为山脊（北坡到山脊）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "R-18 状态为已确认",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "R-18 保留原确认事实",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "R-18 记录提供旧图册入口且保留身份/钉版 v1",
+      "ok": true,
+      "detail": "href=/desk.html?reg=R-18&release=v1"
+    },
+    {
+      "name": "路径变更列表含 R-18 行",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "路径变更列表含 R-20 行",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "查找框按 R-18 打开同一记录",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "路径式深链 /route/R-18 直接打开 R-18",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "hash 式深链 /#/route?reg=R-20 打开 R-20",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "R-20 状态为待确认",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "R-20 仍是另一笔登记（山脊垭口绕行）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "R-20 详情不混入 R-18 确认事实",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "R-20 有未发布提示",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "R-20 重复提交后列表仍只有一条",
+      "ok": true,
+      "detail": "count=1"
+    },
+    {
+      "name": "用 R-20 编号重复登记被幂等拦截",
+      "ok": true,
+      "detail": "登记编号 R-20 已存在（当前状态「待确认」），重复提交未重复生效"
+    },
+    {
+      "name": "幂等提交后 R-20 仍只有一条",
+      "ok": true,
+      "detail": "count=1"
+    },
+    {
+      "name": "第二次重复提交仍不新增 R-20",
+      "ok": true,
+      "detail": "count=1"
+    },
+    {
+      "name": "进入的旧图册 URL 保留 R-18 身份",
+      "ok": true,
+      "detail": "http://127.0.0.1:5173/desk.html?reg=R-18&release=v1"
+    },
+    {
+      "name": "旧图册外壳锁定 v1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "旧图册入口脚本使用版本绝对路径 /releases/v1/desk.js",
+      "ok": true,
+      "detail": "http://127.0.0.1:5173/releases/v1/desk.js"
+    },
+    {
+      "name": "切换前尚未渲染剖面（值班员发布前先开图册）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "生产已切换为第二次上线构建 v2",
+      "ok": true,
+      "detail": "v2"
+    },
+    {
+      "name": "旧窗口点击后得到 v1 整组三段值",
+      "ok": true,
+      "detail": "got=['北坡：116 至 238 米', '山脊：238 至 351 米', '东谷：351 至 127 米']"
+    },
+    {
+      "name": "剖面容器标记同版 v1 且关联 R-18",
+      "ok": true,
+      "detail": "{'release': 'v1', 'reg': 'R-18', 'count': '3', 'source': 'on-demand-script'}"
+    },
+    {
+      "name": "window.__atlasResult 三段与 v1 发布完全一致且关联 R-18",
+      "ok": true,
+      "detail": "{\"ok\": true, \"recovered\": false, \"release\": \"v1\", \"reg\": \"R-18\", \"source\": \"on-demand-script\", \"attempts\": 1, \"segments\": [{\"name\": \"北坡\", \"start\": 116, \"finish\": 238}, {\"name\": \"山脊\", \"start\": 238, \"finish\": 351}, {\"name\": \"东谷\", \"start\": 351, \"finish\": 127}]}"
+    },
+    {
+      "name": "旧窗口剖面请求只命中 /releases/v1/profile.js 且 200",
+      "ok": true,
+      "detail": "[{\"url\": \"http://127.0.0.1:5173/releases/v1/profile.js\", \"status\": 200}]"
+    },
+    {
+      "name": "旧页回查入口回到 R-18",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回查读到北坡到山脊",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回查读到原确认事实（已确认）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "回查没有滑到 R-20",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "切换前书签 /desk.html 解析为 v1 且清单关联 R-18",
+      "ok": true,
+      "detail": "data-reg=R-18"
+    },
+    {
+      "name": "直接书签旧窗口切换后仍得 v1 三段",
+      "ok": true,
+      "detail": "got=['北坡：116 至 238 米', '山脊：238 至 351 米', '东谷：351 至 127 米']"
+    },
+    {
+      "name": "直接书签剖面关联 R-18 且来自 v1",
+      "ok": true,
+      "detail": "{\"ok\": true, \"recovered\": false, \"release\": \"v1\", \"reg\": \"R-18\", \"source\": \"on-demand-script\", \"attempts\": 1, \"segments\": [{\"name\": \"北坡\", \"start\": 116, \"finish\": 238}, {\"name\": \"山脊\", \"start\": 238, \"finish\": 351}, {\"name\": \"东谷\", \"start\": 351, \"finish\": 127}]}"
+    },
+    {
+      "name": "直接书签旧窗口只请求 v1 剖面",
+      "ok": true,
+      "detail": "[{\"url\": \"http://127.0.0.1:5173/releases/v1/profile.js\", \"status\": 200}]"
+    },
+    {
+      "name": "旧书签 /desk.html 仍可打开图册",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "书签新会话得到 v2 更正后的三段值",
+      "ok": true,
+      "detail": "got=['北坡：116 至 238 米', '山脊：238 至 341 米', '东谷：351 至 127 米']"
+    },
+    {
+      "name": "v2 山脊终点已更正为 341（不再是 351）",
+      "ok": true,
+      "detail": "山脊：238 至 341 米"
+    },
+    {
+      "name": "页面展示更正说明",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "书签当前解析到 v2",
+      "ok": true,
+      "detail": "v2"
+    },
+    {
+      "name": "v2 剖面请求命中 /releases/v2/profile.js 200",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "永久旧版入口 /releases/v1/desk.html 仍给出 v1 三段",
+      "ok": true,
+      "detail": "got=['北坡：116 至 238 米', '山脊：238 至 351 米', '东谷：351 至 127 米']"
+    },
+    {
+      "name": "永久新版入口 /releases/v2/desk.html 给出 v2 三段",
+      "ok": true,
+      "detail": "got=['北坡：116 至 238 米', '山脊：238 至 341 米', '东谷：351 至 127 米']"
+    },
+    {
+      "name": "GET /desk.html HTTP 200（书签兼容）",
+      "ok": true,
+      "detail": "status=200"
+    },
+    {
+      "name": "单次脚本失败经重试后仍获得 v1 完整三段",
+      "ok": true,
+      "detail": "got=['北坡：116 至 238 米', '山脊：238 至 351 米', '东谷：351 至 127 米']"
+    },
+    {
+      "name": "重试恢复走按需脚本且第 2 次尝试成功",
+      "ok": true,
+      "detail": "{\"ok\": true, \"recovered\": false, \"release\": \"v1\", \"reg\": \"R-18\", \"source\": \"on-demand-script\", \"attempts\": 2, \"segments\": [{\"name\": \"北坡\", \"start\": 116, \"finish\": 238}, {\"name\": \"山脊\", \"start\": 238, \"finish\": 351}, {\"name\": \"东谷\", \"start\": 351, \"finish\": 127}]}"
+    },
+    {
+      "name": "旧会话确实记录到 1 次失败的剖面脚本请求",
+      "ok": true,
+      "detail": "[{\"url\": \"http://127.0.0.1:5173/releases/v1/profile.js\", \"status\": 500}, {\"url\": \"http://127.0.0.1:5173/releases/v1/profile.js?retry=2\", \"status\": 200}]"
+    },
+    {
+      "name": "旧会话重试请求成功",
+      "ok": true,
+      "detail": "[{\"url\": \"http://127.0.0.1:5173/releases/v1/profile.js\", \"status\": 500}, {\"url\": \"http://127.0.0.1:5173/releases/v1/profile.js?retry=2\", \"status\": 200}]"
+    },
+    {
+      "name": "持续 404 后旧图册恢复为同版等价 3 段",
+      "ok": true,
+      "detail": "got=['北坡：116 至 238 米', '山脊：238 至 351 米', '东谷：351 至 127 米']"
+    },
+    {
+      "name": "恢复来源标记为同版内置快照",
+      "ok": true,
+      "detail": "{\"ok\": true, \"recovered\": true, \"release\": \"v1\", \"reg\": \"R-18\", \"source\": \"embedded-snapshot\", \"error\": \"Failed to fetch dynamically imported module: http://127.0.0.1:5173/releases/v1/profile.js?retry=3\", \"segments\": [{\"name\": \"北坡\", \"start\": 116, \"finish\": 238}, {\"name\": \"山脊\", \"start\": 238, \"finish\": 351}, {\"name\": \"东谷\", \"start\": 351, \"finish\": 127}]}"
+    },
+    {
+      "name": "兜底前三次脚本尝试均为 404",
+      "ok": true,
+      "detail": "[{\"url\": \"http://127.0.0.1:5173/releases/v1/profile.js\", \"status\": 404}, {\"url\": \"http://127.0.0.1:5173/releases/v1/profile.js?retry=2\", \"status\": 404}, {\"url\": \"http://127.0.0.1:5173/releases/v1/profile.js?retry=3\", \"status\": 404}]"
+    },
+    {
+      "name": "新会话获得 v1 完整三段",
+      "ok": true,
+      "detail": "got=['北坡：116 至 238 米', '山脊：238 至 351 米', '东谷：351 至 127 米']"
+    },
+    {
+      "name": "新会话一次成功（无重试/兜底）",
+      "ok": true,
+      "detail": "{\"ok\": true, \"recovered\": false, \"release\": \"v1\", \"reg\": \"R-18\", \"source\": \"on-demand-script\", \"attempts\": 1, \"segments\": [{\"name\": \"北坡\", \"start\": 116, \"finish\": 238}, {\"name\": \"山脊\", \"start\": 238, \"finish\": 351}, {\"name\": \"东谷\", \"start\": 351, \"finish\": 127}]}"
+    },
+    {
+      "name": "新会话没有失败的脚本请求",
+      "ok": true,
+      "detail": "bad=[] failed=[] responses=[{'url': 'http://127.0.0.1:5173/releases/v1/profile.js', 'status': 200}]"
+    },
+    {
+      "name": "旧覆盖部署上一版产物移除时剖面为 0 段",
+      "ok": true,
+      "detail": "li=0"
+    },
+    {
+      "name": "旧按需脚本 HTTP 404 可查",
+      "ok": true,
+      "detail": "[{\"url\": \"http://127.0.0.1:5173/legacy/profile.js\", \"status\": 404}]"
+    },
+    {
+      "name": "旧客户端动态导入失败（无兜底）",
+      "ok": true,
+      "detail": "Failed to fetch dynamically imported module: http://127.0.0.1:5173/legacy/profile.js"
+    }
+  ]
+}

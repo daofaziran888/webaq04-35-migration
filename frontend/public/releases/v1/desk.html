@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="atlas-release" content="v1" />
+    <title>现场路线图册 · v1（R-18 北坡→山脊）</title>
+    <style>
+      body{font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif;max-width:760px;margin:0 auto;padding:24px;color:#1f2937;line-height:1.6}
+      nav a{margin-right:16px}
+      .release-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0;padding:10px 12px;background:#f1f5f9;border-radius:8px;font-size:14px}
+      .release-badge{font-weight:700;color:#0f766e}
+      .reg-badge{color:#334155}
+      #open{font-size:16px;padding:10px 18px;border:0;border-radius:8px;background:#0f766e;color:#fff;cursor:pointer}
+      #open:disabled{opacity:.6}
+      #profile-status{color:#475569;font-size:14px;min-height:1.4em}
+      .profile-list{padding-left:22px}
+      .profile-segment{margin:6px 0;font-size:16px}
+      .recovered-note{color:#b45309}
+    </style>
+  </head>
+  <body>
+    <nav><a href="/">返回工作台</a><a data-role="record-back" href="/route?reg=R-18">回查登记 R-18</a></nav>
+    <main>
+      <h1>现场路线图册</h1>
+      <p>北岭步道 · 三段观察路线</p>
+      <div id="release-bar" class="release-bar" data-testid="release-bar" data-release="v1" data-reg="R-18">
+        <span data-role="version-badge" class="release-badge">发布版本 v1 · 第一次上线构建</span>
+        <span data-role="reg-badge" class="reg-badge">关联登记 R-18（北坡 → 山脊 · 已确认）</span>
+      </div>
+      <button id="open" type="button" data-testid="open-profile">查看沿线剖面</button>
+      <p id="profile-status" role="status" aria-live="polite">尚未加载剖面；点击按钮按需读取 v1 发布的剖面脚本。</p>
+      <section id="profile" aria-live="polite" data-release="v1" data-reg="R-18"></section>
+    </main>
+    <script type="module" src="./desk.js"></script>
+  </body>
+</html>

@@ -169,6 +169,38 @@ export const SEED_ROWS: Record<string, EntryRow[]> = {
   "route": [
     {
       "id": 1,
+      "status": "已确认",
+      "pending": false,
+      "abnormal": false,
+      "原路径": "北坡",
+      "新路径": "山脊",
+      "变更原因": "北坡到山脊改线，现场核对三段剖面后确认",
+      "登记编号": "R-18",
+      "负责人": "林巡线",
+      "生效版本": "atlas-v1",
+      "附注": "原确认事实：北坡→山脊变更已确认；对应第一次上线图册 v1，三段为北坡116至238米、山脊238至351米、东谷351至127米；可从本记录进入旧图册并按 R-18 回查。",
+      "图册版本": "v1",
+      "关联路线": "北坡→山脊",
+      "确认日期": "2026-12-01",
+    },
+    {
+      "id": 2,
+      "status": "待确认",
+      "pending": true,
+      "abnormal": false,
+      "原路径": "山脊",
+      "新路径": "山脊垭口西侧绕行",
+      "变更原因": "山脊段增设观测点的改线提议，尚待现场确认",
+      "登记编号": "R-20",
+      "负责人": "周测量",
+      "生效版本": "未发布",
+      "附注": "另一笔仍在待确认的登记，尚未进入图册发布；核对历史改线时不得与已确认的 R-18 混淆。",
+      "图册版本": "",
+      "关联路线": "山脊→山脊垭口西侧",
+      "确认日期": "",
+    },
+    {
+      "id": 3,
       "status": "草稿",
       "pending": true,
       "abnormal": false,
@@ -181,7 +213,7 @@ export const SEED_ROWS: Record<string, EntryRow[]> = {
       "附注": "路径变更样例1"
     },
     {
-      "id": 2,
+      "id": 4,
       "status": "待确认",
       "pending": true,
       "abnormal": true,
@@ -194,7 +226,7 @@ export const SEED_ROWS: Record<string, EntryRow[]> = {
       "附注": "路径变更样例2"
     },
     {
-      "id": 3,
+      "id": 5,
       "status": "已确认",
       "pending": false,
       "abnormal": false,

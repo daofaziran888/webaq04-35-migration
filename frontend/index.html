@@ -4,6 +4,23 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>光缆巡检记录</title>
+    <script>
+      // 兼容旧的 hash 形式深链（如 http://host/#/route?reg=R-18）。
+      // 必须在 Vue 路由模块初始化之前执行：把 #/path?query 改写为 history 路径，
+      // 保证按登记编号打开记录时身份（R-18/R-20）不丢、不串号。
+      (function () {
+        try {
+          if (window.location.hash.indexOf('#/') === 0) {
+            var target = window.location.hash.slice(1);
+            if (target && target !== '/') {
+              window.history.replaceState(null, '', target);
+            }
+          }
+        } catch (error) {
+          /* 忽略改写异常，回退为常规路由 */
+        }
+      })();
+    </script>
   </head>
   <body><nav><a href="/desk.html">查阅路线图册</a></nav>
     <div id="app"></div>
